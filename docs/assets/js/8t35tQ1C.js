@@ -1,0 +1,1 @@
+import{_ as n,a as t,b as a,av as s}from"./Flj6v5Zy.js";const o={},r={class:"child-container"};function c(e,i){return a(),t("div",r,[s(e.$slots,"default")])}const l=Object.assign(n(o,[["render",c]]),{__name:"PreviewChildContainer"});export{l as default};

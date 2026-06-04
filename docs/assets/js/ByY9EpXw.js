@@ -1,0 +1,1 @@
+import{d as a,u as s,aO as e,a as r,b as c,av as n}from"./Flj6v5Zy.js";const _=a({__name:"form",setup(o){return s({script:[{src:e.IFRAME_RESIZE,async:!0,type:"text/javascript"},{src:e.IFRAME_PIXEL,async:!0,type:"text/javascript"}]}),(t,p)=>(c(),r("div",null,[n(t.$slots,"default")]))}});export{_ as default};

@@ -1,0 +1,1 @@
+import{d as n,a as i,b as t,e as a,t as o}from"./Flj6v5Zy.js";const s={class:"hl-pricing-table-ribbon-container"},c={class:"hl-pricing-table-ribbon column-highlight-label"},r=n({__name:"PricingTableRibbon",props:{text:{}},setup(l){return(e,b)=>(t(),i("div",s,[a("div",c,o(e.text),1)]))}}),p=Object.assign(r,{__name:"PreviewElementsPricingTableRibbon"});export{p as default};
